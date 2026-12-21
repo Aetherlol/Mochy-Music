@@ -1,3 +1,4 @@
+// Build setup for Streamy, derived from realidkroo's Mochy Music: https://github.com/realidkroo/mochy-music
 import org.jetbrains.kotlin.gradle.dsl.JvmTarget
 import com.android.build.api.dsl.ApplicationExtension
 import java.util.Properties

@@ -566,7 +566,7 @@ private fun ColumnScope.AboutSheetContent(
                         .padding(horizontal = 18.dp, vertical = 16.dp),
             ) {
                 Text(
-                    text = stringResource(R.string.about_app_description),
+                    text = stringResource(R.string.streamy_credit) + "\n\n" + stringResource(R.string.about_app_description),
                     fontSize = 15.sp,
                     lineHeight = 19.sp,
                     fontWeight = FontWeight.Bold,

@@ -1,3 +1,4 @@
+// Streamy's app class, forked app from: Mochy Music (https://github.com/realidkroo/mochy-music)
 // App.kt
 
 package com.mochyy.mochymusic

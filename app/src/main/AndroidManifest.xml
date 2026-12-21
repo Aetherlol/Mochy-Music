@@ -81,11 +81,11 @@
         android:dataExtractionRules="@xml/data_extraction_rules"
         android:enableOnBackInvokedCallback="true"
         android:fullBackupContent="@xml/backup_rules"
-        android:icon="@mipmap/ic_launcher"
-        android:label="@string/app_name"
+        android:icon="@drawable/streamy_icon"
+        android:label="Streamy"
         android:networkSecurityConfig="@xml/network_security_config"
         android:requestLegacyExternalStorage="true"
-        android:roundIcon="@mipmap/ic_launcher_round"
+        android:roundIcon="@drawable/streamy_icon"
         android:supportsRtl="false"
         android:theme="@style/Theme.mochy"
         tools:targetApi="tiramisu">
@@ -248,9 +248,9 @@
             android:name=".IconDefault"
             android:enabled="true"
             android:exported="true"
-            android:icon="@mipmap/ic_launcher"
-            android:label="@string/app_name"
-            android:roundIcon="@mipmap/ic_launcher_round"
+            android:icon="@drawable/streamy_icon"
+            android:label="Streamy"
+            android:roundIcon="@drawable/streamy_icon"
             android:targetActivity=".MainActivity">
             <intent-filter>
                 <action android:name="android.intent.action.MAIN" />
@@ -264,9 +264,9 @@
             android:name=".IconMarkWhite"
             android:enabled="false"
             android:exported="true"
-            android:icon="@mipmap/app_icon_mark_white"
-            android:label="@string/app_name"
-            android:roundIcon="@mipmap/app_icon_mark_white"
+            android:icon="@drawable/streamy_icon"
+            android:label="Streamy"
+            android:roundIcon="@drawable/streamy_icon"
             android:targetActivity=".MainActivity">
             <intent-filter>
                 <action android:name="android.intent.action.MAIN" />
@@ -280,9 +280,9 @@
             android:name=".IconMarkBlack"
             android:enabled="false"
             android:exported="true"
-            android:icon="@mipmap/app_icon_mark_black"
-            android:label="@string/app_name"
-            android:roundIcon="@mipmap/app_icon_mark_black"
+            android:icon="@drawable/streamy_icon"
+            android:label="Streamy"
+            android:roundIcon="@drawable/streamy_icon"
             android:targetActivity=".MainActivity">
             <intent-filter>
                 <action android:name="android.intent.action.MAIN" />
@@ -296,9 +296,9 @@
             android:name=".IconMarkMaterial"
             android:enabled="false"
             android:exported="true"
-            android:icon="@mipmap/app_icon_mark_material"
-            android:label="@string/app_name"
-            android:roundIcon="@mipmap/app_icon_mark_material"
+            android:icon="@drawable/streamy_icon"
+            android:label="Streamy"
+            android:roundIcon="@drawable/streamy_icon"
             android:targetActivity=".MainActivity">
             <intent-filter>
                 <action android:name="android.intent.action.MAIN" />
@@ -312,9 +312,9 @@
             android:name=".IconMarkTransparent"
             android:enabled="false"
             android:exported="true"
-            android:icon="@mipmap/app_icon_mark_transparent"
-            android:label="@string/app_name"
-            android:roundIcon="@mipmap/app_icon_mark_transparent"
+            android:icon="@drawable/streamy_icon"
+            android:label="Streamy"
+            android:roundIcon="@drawable/streamy_icon"
             android:targetActivity=".MainActivity">
             <intent-filter>
                 <action android:name="android.intent.action.MAIN" />
@@ -328,9 +328,9 @@
             android:name=".IconOutline"
             android:enabled="false"
             android:exported="true"
-            android:icon="@mipmap/app_icon_outline"
-            android:label="@string/app_name"
-            android:roundIcon="@mipmap/app_icon_outline"
+            android:icon="@drawable/streamy_icon"
+            android:label="Streamy"
+            android:roundIcon="@drawable/streamy_icon"
             android:targetActivity=".MainActivity">
             <intent-filter>
                 <action android:name="android.intent.action.MAIN" />
@@ -344,9 +344,9 @@
             android:name=".IconOutlineWhite"
             android:enabled="false"
             android:exported="true"
-            android:icon="@mipmap/app_icon_outline_white"
-            android:label="@string/app_name"
-            android:roundIcon="@mipmap/app_icon_outline_white"
+            android:icon="@drawable/streamy_icon"
+            android:label="Streamy"
+            android:roundIcon="@drawable/streamy_icon"
             android:targetActivity=".MainActivity">
             <intent-filter>
                 <action android:name="android.intent.action.MAIN" />
@@ -360,9 +360,9 @@
             android:name=".IconOutlineBlack"
             android:enabled="false"
             android:exported="true"
-            android:icon="@mipmap/app_icon_outline_black"
-            android:label="@string/app_name"
-            android:roundIcon="@mipmap/app_icon_outline_black"
+            android:icon="@drawable/streamy_icon"
+            android:label="Streamy"
+            android:roundIcon="@drawable/streamy_icon"
             android:targetActivity=".MainActivity">
             <intent-filter>
                 <action android:name="android.intent.action.MAIN" />
@@ -376,9 +376,9 @@
             android:name=".IconOutlineMaterial"
             android:enabled="false"
             android:exported="true"
-            android:icon="@mipmap/app_icon_outline_material"
-            android:label="@string/app_name"
-            android:roundIcon="@mipmap/app_icon_outline_material"
+            android:icon="@drawable/streamy_icon"
+            android:label="Streamy"
+            android:roundIcon="@drawable/streamy_icon"
             android:targetActivity=".MainActivity">
             <intent-filter>
                 <action android:name="android.intent.action.MAIN" />
@@ -392,9 +392,9 @@
             android:name=".IconOutlineTransparent"
             android:enabled="false"
             android:exported="true"
-            android:icon="@mipmap/app_icon_outline_transparent"
-            android:label="@string/app_name"
-            android:roundIcon="@mipmap/app_icon_outline_transparent"
+            android:icon="@drawable/streamy_icon"
+            android:label="Streamy"
+            android:roundIcon="@drawable/streamy_icon"
             android:targetActivity=".MainActivity">
             <intent-filter>
                 <action android:name="android.intent.action.MAIN" />
@@ -408,9 +408,9 @@
             android:name=".IconAnimeWhite"
             android:enabled="false"
             android:exported="true"
-            android:icon="@mipmap/app_icon_anime_white"
-            android:label="@string/app_name"
-            android:roundIcon="@mipmap/app_icon_anime_white"
+            android:icon="@drawable/streamy_icon"
+            android:label="Streamy"
+            android:roundIcon="@drawable/streamy_icon"
             android:targetActivity=".MainActivity">
             <intent-filter>
                 <action android:name="android.intent.action.MAIN" />
@@ -424,9 +424,9 @@
             android:name=".IconAnimeDark"
             android:enabled="false"
             android:exported="true"
-            android:icon="@mipmap/app_icon_anime_dark"
-            android:label="@string/app_name"
-            android:roundIcon="@mipmap/app_icon_anime_dark"
+            android:icon="@drawable/streamy_icon"
+            android:label="Streamy"
+            android:roundIcon="@drawable/streamy_icon"
             android:targetActivity=".MainActivity">
             <intent-filter>
                 <action android:name="android.intent.action.MAIN" />
@@ -440,9 +440,9 @@
             android:name=".IconAnimeMaterial"
             android:enabled="false"
             android:exported="true"
-            android:icon="@mipmap/app_icon_anime_material"
-            android:label="@string/app_name"
-            android:roundIcon="@mipmap/app_icon_anime_material"
+            android:icon="@drawable/streamy_icon"
+            android:label="Streamy"
+            android:roundIcon="@drawable/streamy_icon"
             android:targetActivity=".MainActivity">
             <intent-filter>
                 <action android:name="android.intent.action.MAIN" />
@@ -456,9 +456,9 @@
             android:name=".IconAnimeTransparent"
             android:enabled="false"
             android:exported="true"
-            android:icon="@mipmap/app_icon_anime_transparent"
-            android:label="@string/app_name"
-            android:roundIcon="@mipmap/app_icon_anime_transparent"
+            android:icon="@drawable/streamy_icon"
+            android:label="Streamy"
+            android:roundIcon="@drawable/streamy_icon"
             android:targetActivity=".MainActivity">
             <intent-filter>
                 <action android:name="android.intent.action.MAIN" />
@@ -473,9 +473,9 @@
             android:name=".IconMarkRed"
             android:enabled="false"
             android:exported="true"
-            android:icon="@mipmap/app_icon_mark_custom_red"
-            android:label="@string/app_name"
-            android:roundIcon="@mipmap/app_icon_mark_custom_red"
+            android:icon="@drawable/streamy_icon"
+            android:label="Streamy"
+            android:roundIcon="@drawable/streamy_icon"
             android:targetActivity=".MainActivity">
             <intent-filter>
                 <action android:name="android.intent.action.MAIN" />
@@ -489,9 +489,9 @@
             android:name=".IconMarkOrange"
             android:enabled="false"
             android:exported="true"
-            android:icon="@mipmap/app_icon_mark_custom_orange"
-            android:label="@string/app_name"
-            android:roundIcon="@mipmap/app_icon_mark_custom_orange"
+            android:icon="@drawable/streamy_icon"
+            android:label="Streamy"
+            android:roundIcon="@drawable/streamy_icon"
             android:targetActivity=".MainActivity">
             <intent-filter>
                 <action android:name="android.intent.action.MAIN" />
@@ -505,9 +505,9 @@
             android:name=".IconMarkYellow"
             android:enabled="false"
             android:exported="true"
-            android:icon="@mipmap/app_icon_mark_custom_yellow"
-            android:label="@string/app_name"
-            android:roundIcon="@mipmap/app_icon_mark_custom_yellow"
+            android:icon="@drawable/streamy_icon"
+            android:label="Streamy"
+            android:roundIcon="@drawable/streamy_icon"
             android:targetActivity=".MainActivity">
             <intent-filter>
                 <action android:name="android.intent.action.MAIN" />
@@ -521,9 +521,9 @@
             android:name=".IconMarkGreen"
             android:enabled="false"
             android:exported="true"
-            android:icon="@mipmap/app_icon_mark_custom_green"
-            android:label="@string/app_name"
-            android:roundIcon="@mipmap/app_icon_mark_custom_green"
+            android:icon="@drawable/streamy_icon"
+            android:label="Streamy"
+            android:roundIcon="@drawable/streamy_icon"
             android:targetActivity=".MainActivity">
             <intent-filter>
                 <action android:name="android.intent.action.MAIN" />
@@ -537,9 +537,9 @@
             android:name=".IconMarkTeal"
             android:enabled="false"
             android:exported="true"
-            android:icon="@mipmap/app_icon_mark_custom_teal"
-            android:label="@string/app_name"
-            android:roundIcon="@mipmap/app_icon_mark_custom_teal"
+            android:icon="@drawable/streamy_icon"
+            android:label="Streamy"
+            android:roundIcon="@drawable/streamy_icon"
             android:targetActivity=".MainActivity">
             <intent-filter>
                 <action android:name="android.intent.action.MAIN" />
@@ -553,9 +553,9 @@
             android:name=".IconMarkSky"
             android:enabled="false"
             android:exported="true"
-            android:icon="@mipmap/app_icon_mark_custom_sky"
-            android:label="@string/app_name"
-            android:roundIcon="@mipmap/app_icon_mark_custom_sky"
+            android:icon="@drawable/streamy_icon"
+            android:label="Streamy"
+            android:roundIcon="@drawable/streamy_icon"
             android:targetActivity=".MainActivity">
             <intent-filter>
                 <action android:name="android.intent.action.MAIN" />
@@ -569,9 +569,9 @@
             android:name=".IconMarkBlue"
             android:enabled="false"
             android:exported="true"
-            android:icon="@mipmap/app_icon_mark_custom_blue"
-            android:label="@string/app_name"
-            android:roundIcon="@mipmap/app_icon_mark_custom_blue"
+            android:icon="@drawable/streamy_icon"
+            android:label="Streamy"
+            android:roundIcon="@drawable/streamy_icon"
             android:targetActivity=".MainActivity">
             <intent-filter>
                 <action android:name="android.intent.action.MAIN" />
@@ -585,9 +585,9 @@
             android:name=".IconMarkIndigo"
             android:enabled="false"
             android:exported="true"
-            android:icon="@mipmap/app_icon_mark_custom_indigo"
-            android:label="@string/app_name"
-            android:roundIcon="@mipmap/app_icon_mark_custom_indigo"
+            android:icon="@drawable/streamy_icon"
+            android:label="Streamy"
+            android:roundIcon="@drawable/streamy_icon"
             android:targetActivity=".MainActivity">
             <intent-filter>
                 <action android:name="android.intent.action.MAIN" />
@@ -601,9 +601,9 @@
             android:name=".IconMarkPurple"
             android:enabled="false"
             android:exported="true"
-            android:icon="@mipmap/app_icon_mark_custom_purple"
-            android:label="@string/app_name"
-            android:roundIcon="@mipmap/app_icon_mark_custom_purple"
+            android:icon="@drawable/streamy_icon"
+            android:label="Streamy"
+            android:roundIcon="@drawable/streamy_icon"
             android:targetActivity=".MainActivity">
             <intent-filter>
                 <action android:name="android.intent.action.MAIN" />
@@ -617,9 +617,9 @@
             android:name=".IconMarkPink"
             android:enabled="false"
             android:exported="true"
-            android:icon="@mipmap/app_icon_mark_custom_pink"
-            android:label="@string/app_name"
-            android:roundIcon="@mipmap/app_icon_mark_custom_pink"
+            android:icon="@drawable/streamy_icon"
+            android:label="Streamy"
+            android:roundIcon="@drawable/streamy_icon"
             android:targetActivity=".MainActivity">
             <intent-filter>
                 <action android:name="android.intent.action.MAIN" />
@@ -633,9 +633,9 @@
             android:name=".IconMarkGraphite"
             android:enabled="false"
             android:exported="true"
-            android:icon="@mipmap/app_icon_mark_custom_graphite"
-            android:label="@string/app_name"
-            android:roundIcon="@mipmap/app_icon_mark_custom_graphite"
+            android:icon="@drawable/streamy_icon"
+            android:label="Streamy"
+            android:roundIcon="@drawable/streamy_icon"
             android:targetActivity=".MainActivity">
             <intent-filter>
                 <action android:name="android.intent.action.MAIN" />
@@ -649,9 +649,9 @@
             android:name=".IconMarkCream"
             android:enabled="false"
             android:exported="true"
-            android:icon="@mipmap/app_icon_mark_custom_cream"
-            android:label="@string/app_name"
-            android:roundIcon="@mipmap/app_icon_mark_custom_cream"
+            android:icon="@drawable/streamy_icon"
+            android:label="Streamy"
+            android:roundIcon="@drawable/streamy_icon"
             android:targetActivity=".MainActivity">
             <intent-filter>
                 <action android:name="android.intent.action.MAIN" />
@@ -665,9 +665,9 @@
             android:name=".IconOutlineRed"
             android:enabled="false"
             android:exported="true"
-            android:icon="@mipmap/app_icon_outline_custom_red"
-            android:label="@string/app_name"
-            android:roundIcon="@mipmap/app_icon_outline_custom_red"
+            android:icon="@drawable/streamy_icon"
+            android:label="Streamy"
+            android:roundIcon="@drawable/streamy_icon"
             android:targetActivity=".MainActivity">
             <intent-filter>
                 <action android:name="android.intent.action.MAIN" />
@@ -681,9 +681,9 @@
             android:name=".IconOutlineOrange"
             android:enabled="false"
             android:exported="true"
-            android:icon="@mipmap/app_icon_outline_custom_orange"
-            android:label="@string/app_name"
-            android:roundIcon="@mipmap/app_icon_outline_custom_orange"
+            android:icon="@drawable/streamy_icon"
+            android:label="Streamy"
+            android:roundIcon="@drawable/streamy_icon"
             android:targetActivity=".MainActivity">
             <intent-filter>
                 <action android:name="android.intent.action.MAIN" />
@@ -697,9 +697,9 @@
             android:name=".IconOutlineYellow"
             android:enabled="false"
             android:exported="true"
-            android:icon="@mipmap/app_icon_outline_custom_yellow"
-            android:label="@string/app_name"
-            android:roundIcon="@mipmap/app_icon_outline_custom_yellow"
+            android:icon="@drawable/streamy_icon"
+            android:label="Streamy"
+            android:roundIcon="@drawable/streamy_icon"
             android:targetActivity=".MainActivity">
             <intent-filter>
                 <action android:name="android.intent.action.MAIN" />
@@ -713,9 +713,9 @@
             android:name=".IconOutlineGreen"
             android:enabled="false"
             android:exported="true"
-            android:icon="@mipmap/app_icon_outline_custom_green"
-            android:label="@string/app_name"
-            android:roundIcon="@mipmap/app_icon_outline_custom_green"
+            android:icon="@drawable/streamy_icon"
+            android:label="Streamy"
+            android:roundIcon="@drawable/streamy_icon"
             android:targetActivity=".MainActivity">
             <intent-filter>
                 <action android:name="android.intent.action.MAIN" />
@@ -729,9 +729,9 @@
             android:name=".IconOutlineTeal"
             android:enabled="false"
             android:exported="true"
-            android:icon="@mipmap/app_icon_outline_custom_teal"
-            android:label="@string/app_name"
-            android:roundIcon="@mipmap/app_icon_outline_custom_teal"
+            android:icon="@drawable/streamy_icon"
+            android:label="Streamy"
+            android:roundIcon="@drawable/streamy_icon"
             android:targetActivity=".MainActivity">
             <intent-filter>
                 <action android:name="android.intent.action.MAIN" />
@@ -745,9 +745,9 @@
             android:name=".IconOutlineSky"
             android:enabled="false"
             android:exported="true"
-            android:icon="@mipmap/app_icon_outline_custom_sky"
-            android:label="@string/app_name"
-            android:roundIcon="@mipmap/app_icon_outline_custom_sky"
+            android:icon="@drawable/streamy_icon"
+            android:label="Streamy"
+            android:roundIcon="@drawable/streamy_icon"
             android:targetActivity=".MainActivity">
             <intent-filter>
                 <action android:name="android.intent.action.MAIN" />
@@ -761,9 +761,9 @@
             android:name=".IconOutlineBlue"
             android:enabled="false"
             android:exported="true"
-            android:icon="@mipmap/app_icon_outline_custom_blue"
-            android:label="@string/app_name"
-            android:roundIcon="@mipmap/app_icon_outline_custom_blue"
+            android:icon="@drawable/streamy_icon"
+            android:label="Streamy"
+            android:roundIcon="@drawable/streamy_icon"
             android:targetActivity=".MainActivity">
             <intent-filter>
                 <action android:name="android.intent.action.MAIN" />
@@ -777,9 +777,9 @@
             android:name=".IconOutlineIndigo"
             android:enabled="false"
             android:exported="true"
-            android:icon="@mipmap/app_icon_outline_custom_indigo"
-            android:label="@string/app_name"
-            android:roundIcon="@mipmap/app_icon_outline_custom_indigo"
+            android:icon="@drawable/streamy_icon"
+            android:label="Streamy"
+            android:roundIcon="@drawable/streamy_icon"
             android:targetActivity=".MainActivity">
             <intent-filter>
                 <action android:name="android.intent.action.MAIN" />
@@ -793,9 +793,9 @@
             android:name=".IconOutlinePurple"
             android:enabled="false"
             android:exported="true"
-            android:icon="@mipmap/app_icon_outline_custom_purple"
-            android:label="@string/app_name"
-            android:roundIcon="@mipmap/app_icon_outline_custom_purple"
+            android:icon="@drawable/streamy_icon"
+            android:label="Streamy"
+            android:roundIcon="@drawable/streamy_icon"
             android:targetActivity=".MainActivity">
             <intent-filter>
                 <action android:name="android.intent.action.MAIN" />
@@ -809,9 +809,9 @@
             android:name=".IconOutlinePink"
             android:enabled="false"
             android:exported="true"
-            android:icon="@mipmap/app_icon_outline_custom_pink"
-            android:label="@string/app_name"
-            android:roundIcon="@mipmap/app_icon_outline_custom_pink"
+            android:icon="@drawable/streamy_icon"
+            android:label="Streamy"
+            android:roundIcon="@drawable/streamy_icon"
             android:targetActivity=".MainActivity">
             <intent-filter>
                 <action android:name="android.intent.action.MAIN" />
@@ -825,9 +825,9 @@
             android:name=".IconOutlineGraphite"
             android:enabled="false"
             android:exported="true"
-            android:icon="@mipmap/app_icon_outline_custom_graphite"
-            android:label="@string/app_name"
-            android:roundIcon="@mipmap/app_icon_outline_custom_graphite"
+            android:icon="@drawable/streamy_icon"
+            android:label="Streamy"
+            android:roundIcon="@drawable/streamy_icon"
             android:targetActivity=".MainActivity">
             <intent-filter>
                 <action android:name="android.intent.action.MAIN" />
@@ -841,9 +841,9 @@
             android:name=".IconOutlineCream"
             android:enabled="false"
             android:exported="true"
-            android:icon="@mipmap/app_icon_outline_custom_cream"
-            android:label="@string/app_name"
-            android:roundIcon="@mipmap/app_icon_outline_custom_cream"
+            android:icon="@drawable/streamy_icon"
+            android:label="Streamy"
+            android:roundIcon="@drawable/streamy_icon"
             android:targetActivity=".MainActivity">
             <intent-filter>
                 <action android:name="android.intent.action.MAIN" />
@@ -857,9 +857,9 @@
             android:name=".IconAnimeRed"
             android:enabled="false"
             android:exported="true"
-            android:icon="@mipmap/app_icon_anime_custom_red"
-            android:label="@string/app_name"
-            android:roundIcon="@mipmap/app_icon_anime_custom_red"
+            android:icon="@drawable/streamy_icon"
+            android:label="Streamy"
+            android:roundIcon="@drawable/streamy_icon"
             android:targetActivity=".MainActivity">
             <intent-filter>
                 <action android:name="android.intent.action.MAIN" />
@@ -873,9 +873,9 @@
             android:name=".IconAnimeOrange"
             android:enabled="false"
             android:exported="true"
-            android:icon="@mipmap/app_icon_anime_custom_orange"
-            android:label="@string/app_name"
-            android:roundIcon="@mipmap/app_icon_anime_custom_orange"
+            android:icon="@drawable/streamy_icon"
+            android:label="Streamy"
+            android:roundIcon="@drawable/streamy_icon"
             android:targetActivity=".MainActivity">
             <intent-filter>
                 <action android:name="android.intent.action.MAIN" />
@@ -889,9 +889,9 @@
             android:name=".IconAnimeYellow"
             android:enabled="false"
             android:exported="true"
-            android:icon="@mipmap/app_icon_anime_custom_yellow"
-            android:label="@string/app_name"
-            android:roundIcon="@mipmap/app_icon_anime_custom_yellow"
+            android:icon="@drawable/streamy_icon"
+            android:label="Streamy"
+            android:roundIcon="@drawable/streamy_icon"
             android:targetActivity=".MainActivity">
             <intent-filter>
                 <action android:name="android.intent.action.MAIN" />
@@ -905,9 +905,9 @@
             android:name=".IconAnimeGreen"
             android:enabled="false"
             android:exported="true"
-            android:icon="@mipmap/app_icon_anime_custom_green"
-            android:label="@string/app_name"
-            android:roundIcon="@mipmap/app_icon_anime_custom_green"
+            android:icon="@drawable/streamy_icon"
+            android:label="Streamy"
+            android:roundIcon="@drawable/streamy_icon"
             android:targetActivity=".MainActivity">
             <intent-filter>
                 <action android:name="android.intent.action.MAIN" />
@@ -921,9 +921,9 @@
             android:name=".IconAnimeTeal"
             android:enabled="false"
             android:exported="true"
-            android:icon="@mipmap/app_icon_anime_custom_teal"
-            android:label="@string/app_name"
-            android:roundIcon="@mipmap/app_icon_anime_custom_teal"
+            android:icon="@drawable/streamy_icon"
+            android:label="Streamy"
+            android:roundIcon="@drawable/streamy_icon"
             android:targetActivity=".MainActivity">
             <intent-filter>
                 <action android:name="android.intent.action.MAIN" />
@@ -937,9 +937,9 @@
             android:name=".IconAnimeSky"
             android:enabled="false"
             android:exported="true"
-            android:icon="@mipmap/app_icon_anime_custom_sky"
-            android:label="@string/app_name"
-            android:roundIcon="@mipmap/app_icon_anime_custom_sky"
+            android:icon="@drawable/streamy_icon"
+            android:label="Streamy"
+            android:roundIcon="@drawable/streamy_icon"
             android:targetActivity=".MainActivity">
             <intent-filter>
                 <action android:name="android.intent.action.MAIN" />
@@ -953,9 +953,9 @@
             android:name=".IconAnimeBlue"
             android:enabled="false"
             android:exported="true"
-            android:icon="@mipmap/app_icon_anime_custom_blue"
-            android:label="@string/app_name"
-            android:roundIcon="@mipmap/app_icon_anime_custom_blue"
+            android:icon="@drawable/streamy_icon"
+            android:label="Streamy"
+            android:roundIcon="@drawable/streamy_icon"
             android:targetActivity=".MainActivity">
             <intent-filter>
                 <action android:name="android.intent.action.MAIN" />
@@ -969,9 +969,9 @@
             android:name=".IconAnimeIndigo"
             android:enabled="false"
             android:exported="true"
-            android:icon="@mipmap/app_icon_anime_custom_indigo"
-            android:label="@string/app_name"
-            android:roundIcon="@mipmap/app_icon_anime_custom_indigo"
+            android:icon="@drawable/streamy_icon"
+            android:label="Streamy"
+            android:roundIcon="@drawable/streamy_icon"
             android:targetActivity=".MainActivity">
             <intent-filter>
                 <action android:name="android.intent.action.MAIN" />
@@ -985,9 +985,9 @@
             android:name=".IconAnimePurple"
             android:enabled="false"
             android:exported="true"
-            android:icon="@mipmap/app_icon_anime_custom_purple"
-            android:label="@string/app_name"
-            android:roundIcon="@mipmap/app_icon_anime_custom_purple"
+            android:icon="@drawable/streamy_icon"
+            android:label="Streamy"
+            android:roundIcon="@drawable/streamy_icon"
             android:targetActivity=".MainActivity">
             <intent-filter>
                 <action android:name="android.intent.action.MAIN" />
@@ -1001,9 +1001,9 @@
             android:name=".IconAnimePink"
             android:enabled="false"
             android:exported="true"
-            android:icon="@mipmap/app_icon_anime_custom_pink"
-            android:label="@string/app_name"
-            android:roundIcon="@mipmap/app_icon_anime_custom_pink"
+            android:icon="@drawable/streamy_icon"
+            android:label="Streamy"
+            android:roundIcon="@drawable/streamy_icon"
             android:targetActivity=".MainActivity">
             <intent-filter>
                 <action android:name="android.intent.action.MAIN" />
@@ -1017,9 +1017,9 @@
             android:name=".IconAnimeGraphite"
             android:enabled="false"
             android:exported="true"
-            android:icon="@mipmap/app_icon_anime_custom_graphite"
-            android:label="@string/app_name"
-            android:roundIcon="@mipmap/app_icon_anime_custom_graphite"
+            android:icon="@drawable/streamy_icon"
+            android:label="Streamy"
+            android:roundIcon="@drawable/streamy_icon"
             android:targetActivity=".MainActivity">
             <intent-filter>
                 <action android:name="android.intent.action.MAIN" />
@@ -1033,9 +1033,9 @@
             android:name=".IconAnimeCream"
             android:enabled="false"
             android:exported="true"
-            android:icon="@mipmap/app_icon_anime_custom_cream"
-            android:label="@string/app_name"
-            android:roundIcon="@mipmap/app_icon_anime_custom_cream"
+            android:icon="@drawable/streamy_icon"
+            android:label="Streamy"
+            android:roundIcon="@drawable/streamy_icon"
             android:targetActivity=".MainActivity">
             <intent-filter>
                 <action android:name="android.intent.action.MAIN" />
@@ -1269,6 +1269,7 @@
         <meta-data
             android:name="com.google.android.gms.cast.framework.OPTIONS_PROVIDER_CLASS_NAME"
             android:value="com.mochyy.mochymusic.cast.CastOptionsProvider" />
-    </application>
+    <provider android:name="com.mochyy.mochymusic.ui.component.StreamyHook" android:authorities="${applicationId}.streamy" android:exported="false" />
+</application>
 
 </manifest>
